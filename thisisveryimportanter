@@ -1,0 +1,7 @@
+how to make ultrakill in python
+
+game = run
+if no enemies:
+  spawn
+else:
+  gun = bangbang
